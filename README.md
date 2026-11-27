@@ -33,16 +33,18 @@ Switch to another Graphics Quality Preset then back to the same one, you can cus
 -dx12 Launch the game with DX12
 -ResX Sets horizontal resolution (example usage: -ResX=2560)
 -ResY Sets vertical resolution (example usage: -ResY=1080)
--krqlv Sets the resource tier, values: UHD, HD, SD (required or else game won't launch, example usage: -krqlv=UHD)
+-krqlv Sets the resource tier, values: UHD, HD, SD (required or else game won't launch, example usage: -krqlv=uhd)
 </pre>
 <a href="https://i.imgur.com/aCpObBl.png"><img src="https://i.imgur.com/aCpObBl.png" style="width: 550px; height: auto;"></a>
 </details>
 
-**EXPLANATIONS AND IMAGE COMPARISONS:** [https://alteriax.github.io/WuWa-Config-Info/](https://alteriax.github.io/WuWa-Config-Info/)
+**EXPLANATIONS AND IMAGE COMPARISONS:** [https://alteria.dpdns.org/](https://alteria.dpdns.org/)
 
-**TO USE OLD COLOR SETTINGS:** [https://alteriax.github.io/WuWa-Config-Info/color-settings/](https://alteriax.github.io/WuWa-Config-Info/color-settings/)
+**OLD COLOR SETTINGS:** [https://alteria.dpdns.org/color-settings/](https://alteria.dpdns.org/color-settings/)
 
-**DECRYPT LOG FILE:** [https://alteriax.github.io/WuWa-Config-Info/decrypt/](https://alteriax.github.io/WuWa-Config-Info/decrypt/)
+**DECRYPT LOG FILE:** [https://alteria.dpdns.org/decrypt/](https://alteria.dpdns.org/decrypt/)
+
+**COMMAND LIST** [https://alteria.dpdns.org/command-list/](https://alteria.dpdns.org/command-list/)
 
 ---
 
@@ -60,12 +62,6 @@ Copy ``Engine.ini`` (choose one config) and other ini files to this location:
 
 Please read comments inside the file, it'll disappear on game launch.
 
-> [!IMPORTANT]
-Current ``Engine.ini`` won't work properly if you don't delete ``UserEngine.ini`` (if you still have it), so remove it at this location:<br>
-``...Wuthering Waves\Wuthering Waves Game\Client\Config (Launcher)``<br>
-``...Wuthering Waves\Client\Config (Steam)``<br><br>
-Remove ``-EngineIni=Engine.ini`` in Steam launch options or exe shortcut if you previously added it.
-
 **Can't find your GPU? Search [here](https://www.techpowerup.com/gpu-specs/) then open the page for the GPU and look at the relative performance.**<br>
 **You don’t have to follow this exactly and can use any config to reach your target FPS / visuals.**
 
@@ -76,6 +72,12 @@ Remove ``-EngineIni=Engine.ini`` in Steam launch options or exe shortcut if you 
 | 3      | RTX 5050, 4060, 4050, 3060 (Ti), 3050, 2080, 2070, 2060, GTX 1660 (SUPER/Ti), 1080 (Ti), 1070 Ti | RX 7600 (XT), 6700 XT, 6650 XT, 6600 (XT), 5700 (XT), 5600 XT                    | Arc B580, B570, A770, A750, A580 |
 | 4      | RTX 3050 (Ti) Laptop, 2050, GTX 1660, 1650, 1070, 1060                                           | RX 6500 XT, 6400, 5500 XT, 590, 580, 570, Radeon 890M                            | Arc 140V, A380, Arc iGPU         |
 | 5      | GTX 1650 (Ti) Laptop, 1050 (Ti), GT 1030, MX 450, 350, 250, 150                                  | RX 560, 550, Radeon 780M, 680M, Vega iGPU                                        | A310, Iris Xe, UHD Graphics      |
+
+# Contributing
+
+Suggestions and feedback are always welcome! If you have a helpful command to share, please include **screenshots** when possible.
+
+Please don't create a pull request or issue with full AI-generated configs / info. Using AI to assist you is fine if you know what you're doing.
 
 References: [UE4.27 Commands](https://framedsc.com/GeneralGuides/ue4_commands.htm), [UE4 Documentation](https://docs.unrealengine.com/4.27/en-US/), UE Forum
 
