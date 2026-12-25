@@ -9,6 +9,8 @@ r.Lumen.Reflections.WaterDownsampleFactor=1
 r.Lumen.TranslucencyReflections.FrontLayer.Allow=1
 r.Lumen.TranslucencyReflections.FrontLayer.DownsampleFactor=1
 r.Water.SingleLayer.Reflection.DownsampleCheckerboard=0
+; Helps performance if CPU bottlenecked when using RT
+r.RayTracing.Geometry.InstancedStaticMeshes.Culling=1
 ```
 
 ---
